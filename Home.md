@@ -1,1 +1,1 @@
-Welcome to the CS55-FinalProject wiki!
+Welcome to the Lindsey and Yan's CS55 Final Project wiki!
