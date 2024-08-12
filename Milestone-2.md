@@ -5,7 +5,7 @@ This diagram depicts a proposed Cloud computing environment for a small to mediu
 
 # Deployment Plan
 1. Setup the Virtual Private Cloud
-- Create VPC and allocate CIDR block
+- Create VPC and allocate CIDR block (e.g., 10.0.0.0/16)
 - Divide this block into public and private subnets
 - Create an Internet Gateway for the VPC and update route table
 2. Deploy EC2 Instances
@@ -14,7 +14,7 @@ This diagram depicts a proposed Cloud computing environment for a small to mediu
 
 | **Instance/Resource**                       | **Inbound Rules**                                                                                                                                 | **Outbound Rules**                                                               | **Purpose/Notes**                                                                                                         |
 |---------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| **Web Server EC2 (Public Subnet)**           | - HTTP (Port 80) from `0.0.0.0/0`<br>- HTTPS (Port 443) from `0.0.0.0/0`<br>- SSH (Port 22) from `<Internal IP>/32`                            | - Allow All Traffic (`0.0.0.0/0`)                                                | Public-facing web server. SSH restricted to specific IP.                                                                  |
+| **Web Server EC2 (Public Subnet)**           | - HTTP (Port 80) from `0.0.0.0/0`<br>- HTTPS (Port 443) from `0.0.0.0/0`<br>- SSH (Port 22) from `<Trusted IP>/32`                            | - Allow All Traffic (`0.0.0.0/0`)                                                | Public-facing web server. SSH restricted to specific IP.                                                                  |
 | **Engineering Dev EC2 (Private Subnet)**     | - Custom App Ports (e.g., 8080, 3000) from `10.0.0.0/16`<br>- SSH (Port 22) from `10.0.0.0/16`                                                    | - Allow All Traffic (`0.0.0.0/0`)                                                | Internal development server. Restrict inbound to internal VPC IPs.                                                        |
 | **HR Records Mgmt EC2 (Private Subnet)**     | - DB Access (e.g., Port 5432, 3306) from `10.0.0.0/16`<br>- SSH (Port 22) from `10.0.0.0/16`                                                      | - Allow All Traffic (`0.0.0.0/0`)                                                | Manages sensitive HR data. Strict inbound rules with internal IP restrictions.                                             |
 | **IT Management EC2 (Private Subnet)**       | - Management Tools Ports (e.g., 8080) from `10.0.0.0/16`<br>- SSH (Port 22) from `10.0.0.0/16`                                                    | - Allow All Traffic (`0.0.0.0/0`)                                                | IT management tasks. Limit access to specific internal IP ranges.                                                         |
