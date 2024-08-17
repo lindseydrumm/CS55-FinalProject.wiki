@@ -25,6 +25,8 @@ This diagram depicts a proposed Cloud computing environment for a small to mediu
 3. Configure S3 Buckets
 - Create an bucket for HR documents and configure policies to restrict access to authorized users
 - Create bucket for general backup purposes 
+
+#### For Milestone 4
 4. Set up Lambda Functions
 - Create Lambda functions that monitor the EC2 instances, S3 bucket access logs, and network traffic
 - Use Amazon CloudWatch to trigger Lambda functions based on specific events or thresholds
