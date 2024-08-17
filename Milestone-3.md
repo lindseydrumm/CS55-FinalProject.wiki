@@ -7,6 +7,7 @@ Navigate to [AWS Console Home](https://us-east-1.console.aws.amazon.com/console/
 
 ### Step 2: Open the Menu
 Open the menu from the Console Home.
+![Image of Menu](https://github.com/lindseydrumm/CS55-FinalProject/tree/master/m3_documentation/vpc1.png)
 
 ### Step 3: Click on All Services
 Select "All services" from the menu.
