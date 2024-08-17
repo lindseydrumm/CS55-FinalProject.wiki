@@ -53,7 +53,7 @@ After creation, click on "View VPC."
 ### Step 11: Internet Gateway
 An internet gateway is automatically created. Update the route table if necessary.
 
-<img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/vp11.png" height="512">
+<img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/vpc11.png" height="512">
 
 ### Step 12: S3 Endpoint
 An endpoint for S3 is automatically created, which will be used to connect S3 storage buckets with the VPC.
