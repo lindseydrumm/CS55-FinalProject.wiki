@@ -1,6 +1,4 @@
-# Deploying a Functional Cloud Environment
-
-## VPC: Steps to deploy a virtual private cloud in AWS
+# VPC: Steps to deploy a virtual private cloud in AWS
 
 ### Step 1: Go to Console Home
 Navigate to [AWS Console Home](https://us-east-1.console.aws.amazon.com/console/home?region=us-east-1).
