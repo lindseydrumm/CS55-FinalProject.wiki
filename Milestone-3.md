@@ -1,1 +1,2 @@
-[VPC]
+# Deploying a Functional Cloud Environment
+- [VPC](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Steps-to-deploy-a-virtual-private-cloud-in-AWS)
