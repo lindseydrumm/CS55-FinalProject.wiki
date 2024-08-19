@@ -1,4 +1,4 @@
-# VPC: Steps to deploy EC2 instances into virtual private cloud
+# EC2: Steps to deploy EC2 instances into virtual private cloud
 
 ### Step 1: Go to Console Home
 Navigate to [AWS Console Home](https://us-east-1.console.aws.amazon.com/console/home?region=us-east-1).
