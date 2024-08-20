@@ -59,6 +59,8 @@ An endpoint for S3 is automatically created, which will be used to connect S3 st
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/vpc12.png" height="512">
 
 ## Adding an EC2 Instance Connect Endpoint
+*Discovered in testing that this will not work because our accounts do not have tunnel IAM permissions*
+
 In order to actually be able to connect to the private subnet, we will be using an EC2 instance connect endpoint. This will allow us to connect to ec2 instances within the private subnet without needing to expose them to the internet. These connection will also be logged in cloudwatch which will be monitored by our automated lambda security functions
 
 ### Step 1: Navigate to Endpoint dashboard
