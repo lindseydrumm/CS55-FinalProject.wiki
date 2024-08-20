@@ -57,3 +57,20 @@ An internet gateway is automatically created. Update the route table if necessar
 An endpoint for S3 is automatically created, which will be used to connect S3 storage buckets with the VPC.
 
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/vpc12.png" height="512">
+
+## Adding an EC2 Instance Connect Endpoint
+In order to actually be able to connect to the private subnet, we will be using an EC2 instance connect endpoint. This will allow us to connect to ec2 instances within the private subnet without needing to expose them to the internet. These connection will also be logged in cloudwatch which will be monitored by our automated lambda security functions
+
+### Step 1: Navigate to Endpoint dashboard
+Click on "Endpoints" in the sidebar when in VPC services
+
+<img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/i1.png" height="512">
+
+### Step 2: Click on Create Endpoint and select EC2 Instance Connect
+
+<img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/i2.png" height="512">
+
+### Step 3: Select your VPC and Subnet. Then click create Endpoint
+
+<img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/i3.png" height="512">
+
