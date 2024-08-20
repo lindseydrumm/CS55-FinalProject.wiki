@@ -24,6 +24,8 @@ This prevents the buckets from being accessed without authentication
 
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/s5.png" height="512">
 
+## Restrict Access to authorized users
+
 ### Step 7: From Dashboard select newly created bucket to view its properties
 
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/s6.png" height="512">
@@ -31,12 +33,12 @@ This prevents the buckets from being accessed without authentication
 ### Step 8: Navigate to Permissions tab
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/s7.png" height="512">
 
-### Edit Bucket Policy
+### Step 9: Edit Bucket Policy
 In the permissions tab click on "Edit" in the Bucket Policy section
 
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/s8.png" height="512">
 
-### Add Policy
+### Step 10: Add Policy
 Click "Add Statement" and use the aws:sourceVPCe condition flag to restrict access to your vpc's endpoint. This denies access to the specified bucket using the specified actions unless the specified gateway endpoint is used.
 
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/m3_documentation/s9.png" height="512">
