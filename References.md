@@ -1,3 +1,5 @@
+https://docs.aws.amazon.com/vpc/latest/userguide/flow-logs.html
+
 https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AWS-logs-and-resource-policy.html
 
 https://medium.com/@contact.sushantpaudyal/automating-instance-security-enhancing-aws-workflows-with-lambda-functions-3c462dbe2e1b 
