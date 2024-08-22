@@ -12,3 +12,20 @@
 - Configure Cloudwatch to trigger a Lambda function when a new log fits the suspicious activity fiter
 - Have Lambda send out alerts
 
+## Example Workflow
+Here’s a simplified example of what a Lambda function might do:
+
+    Event Trigger: CloudWatch triggers the Lambda function based on a metric filter (e.g., "Failed login attempt").
+
+    Log Ingestion: The Lambda function retrieves the log data from CloudWatch.
+
+    Analysis:
+        Parse the log data to extract relevant information (e.g., IP address, username).
+        Check if the IP address is on a known blacklist.
+        Count the number of failed login attempts from the same IP within a specified period.
+
+    Action:
+        If the number of failed attempts exceeds a threshold, invoke another Lambda function to block the IP by updating the security group.
+        Send an alert to the security team with the details of the event.
+
+    Reporting: Store the findings in DynamoDB or S3 for auditing and reporting.
