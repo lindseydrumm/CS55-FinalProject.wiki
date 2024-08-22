@@ -4,7 +4,8 @@
 ### Enable logging from all services
 - Enable VPC Flow Logs
 ### Centralize logs within CloudWatch logs for easy access and analysis
-- ~~Create IAM policy for publishing flow logs to Cloudwatch logs and then use it to create IAM role~~ relearned that our accounts cannot make roles so this is not possible. Using already created AWSServiceCloudWatchEvents role instead
+- ~~Create IAM policy for publishing flow logs to Cloudwatch logs and then use it to create IAM role~~ 
+- Relearned that our accounts cannot make roles so using already created AWSServiceCloudWatchEvents role instead
 - Choose Destination for Log to be Cloudwatch logs
 
 
