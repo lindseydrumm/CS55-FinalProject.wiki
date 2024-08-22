@@ -6,3 +6,5 @@ We used Lambda to create functions that are periodically called by CloudWatch or
 
 `handle_incident()`: responds to an incident of unauthorized access by sending an alert, revoking access, and modifying security groups
 
+`
+
