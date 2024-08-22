@@ -1,8 +1,12 @@
 # Strategy for Implementation/Timeline
 
 ### 1. Setup Log Collection
-- Enable logging form all services
-- Centralize logs within CloudWatch logs for easy access and analysis
+### Enable logging from all services
+- Enable VPC Flow Logs
+### Centralize logs within CloudWatch logs for easy access and analysis
+- ~~Create IAM policy for publishing flow logs to Cloudwatch logs and then use it to create IAM role ~~ relearned that our accounts cannot make roles so this is not possible. Using already created AWSServiceCloudWatchEvents role instead
+- Choose Destination for Log to be Cloudwatch logs
+
 
 ### 2. Process Logs
 - Organize logs into groups
