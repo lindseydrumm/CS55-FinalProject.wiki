@@ -4,9 +4,9 @@
 ### Enable logging from all services
 - Enable VPC Flow Logs
 
-### Centralize logs within CloudWatch logs for easy access and analysis
-- ~~Create IAM policy for publishing flow logs to Cloudwatch logs and then use it to create IAM role~~ 
-- ~~Relearned that our accounts cannot make roles so attempting to use existing role that has necessary permissions~~
+### ~~Centralize logs within CloudWatch logs for easy access and analysis~~
+- Create IAM policy for publishing flow logs to Cloudwatch logs and then use it to create IAM role
+- Relearned that our accounts cannot make roles so attempting to use existing role that has necessary permissions
 - Learned that our accounts do not have the "Pass Roles" ability
 - New strategy is to use a lambda function to create the VPC flow log
 - A log flow group is created, but it does not log anything to CloudWatch. It seems to be an error with permissions
