@@ -20,3 +20,7 @@ We used Lambda to create functions that are periodically called by CloudWatch or
 - `alert_security_team`: sends an alert message through sns
 - `log_incident`: logs incident with ip and timestamp
 
+## Testing
+### Manual Testing
+We used Lambda's built-in testing option to simulate CloudWatch log events.
+
