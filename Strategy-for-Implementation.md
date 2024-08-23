@@ -14,6 +14,9 @@
 ### Pivot to Storing Logs in an S3 Bucket
 - Due to numerous issues and difficulties with IAM and not having neccessary permissions to create or pass roles from our accounts we changed our strategy to storing logs in an S3 bucket instead of Cloudwatch. This makes filtering logs and triggering Lambda functions from that a little more difficult, but at least it works
 
+### Creating a Glue Crawler
+- AWS Glue will simplify the process of filtering logs by automating schema management and cataloging
+- 
 
 ## 2. Process Logs
 - Organize logs into groups
