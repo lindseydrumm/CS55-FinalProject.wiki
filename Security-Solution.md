@@ -2,6 +2,12 @@
 
 We used Lambda to create functions that are periodically called by CloudWatch or are used for specific incidents.
 
+## AWS Services
+- Lambda: Executes the security monitoring and response logic.
+- SNS: Sends security alerts to the designated topic.
+- CloudWatch: Logs incidents and tracks metrics related to suspicious activity.
+- EC2: Manages Network ACLs to block suspicious IP addresses.
+
 ## Functions
 
 `lambda_handler`: extracts data from log and respond to suspicious IPs or login attempts if they are found
