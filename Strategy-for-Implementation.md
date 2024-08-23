@@ -20,7 +20,7 @@
 - Have Lambda send out alerts
 
 ## Example Workflow
-Here’s a simplified example of what a Lambda function might do:
+Here’s an example of what a Lambda function might do:
 
     Event Trigger: CloudWatch triggers the Lambda function based on a metric filter (e.g., "Failed login attempt").
 
