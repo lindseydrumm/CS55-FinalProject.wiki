@@ -1,8 +1,9 @@
-# Log
+# Log/Timeline of Events
 
-### 1. Setup Log Collection
+## 1. Setup Log Collection
 ### Enable logging from all services
 - Enable VPC Flow Logs
+
 ### Centralize logs within CloudWatch logs for easy access and analysis
 - ~~Create IAM policy for publishing flow logs to Cloudwatch logs and then use it to create IAM role~~ 
 - ~~Relearned that our accounts cannot make roles so attempting to use existing role that has necessary permissions~~
@@ -10,12 +11,15 @@
 - New strategy is to use a lambda function to create the VPC flow log
 - A log flow group is created, but it does not log anything to CloudWatch. It seems to be an error with permissions
 
+### Pivot to Storing Logs in an S3 Bucket
+- Due to numerous issues and difficulties with IAM and not having neccessary permissions to create or pass roles from our accounts we changed our strategy to storing logs in an S3 bucket instead of Cloudwatch. This makes filtering logs and triggering Lambda functions from that a little more difficult, but at least it works
 
-### 2. Process Logs
+
+## 2. Process Logs
 - Organize logs into groups
 - Create filters to detect specific patterns or anomilies like failed login attempts or suspicious IPs
 
-### 3. Analysis and Response
+## 3. Analysis and Response
 - Configure Cloudwatch to trigger a Lambda function when a new log fits the suspicious activity fiter
 - Have Lambda send out alerts
 
