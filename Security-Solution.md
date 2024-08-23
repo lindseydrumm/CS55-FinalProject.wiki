@@ -4,7 +4,7 @@ We used Lambda to create functions that are periodically called by CloudWatch or
 
 ## Functions
 
-`lambda_handler()`: extracts data from log and respond to suspicious IPs or login attempts if they are found
+`lambda_handler`: extracts data from log and respond to suspicious IPs or login attempts if they are found
 - `is_known_ip`: returns true if known, false if not
 - `is_ip_suspicious`: gets location data for IP and returns true if it is from a high-risk country
 
