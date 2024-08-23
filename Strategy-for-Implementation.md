@@ -15,8 +15,7 @@
 - Due to numerous issues and difficulties with IAM and not having neccessary permissions to create or pass roles from our accounts we changed our strategy to storing logs in an S3 bucket instead of Cloudwatch. This makes filtering logs and triggering Lambda functions from that a little more difficult, but at least it works
 
 ### Creating a Glue Crawler
-- AWS Glue will simplify the process of filtering logs by automating schema management and cataloging
-- 
+- We decided to use AWS Glue in order to be able to translate the log data within the S3 bucket into a SQL Table we could parse with AWS Athena. However, we discovered that Glue would partition the actual file structure(the folders, and subfolders) instead of the data within the logs. The next approach we will take is to try to get the logs stored in the S3 bucket in plaintext so it is possible to analyize them
 
 ## 2. Process Logs
 - Organize logs into groups
