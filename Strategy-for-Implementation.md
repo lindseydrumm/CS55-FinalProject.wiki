@@ -1,4 +1,4 @@
-# Strategy for Implementation/Timeline
+# Log
 
 ### 1. Setup Log Collection
 ### Enable logging from all services
