@@ -35,4 +35,4 @@ Here’s a simplified example of what a Lambda function might do:
         If the number of failed attempts exceeds a threshold, invoke another Lambda function to block the IP by updating the security group.
         Send an alert to the security team with the details of the event.
 
-    Reporting: Store the findings in DynamoDB or S3 for auditing and reporting.
+    Reporting: Store the findings in S3 for auditing and reporting.
