@@ -23,7 +23,8 @@
 
 ## 3. Analysis and Response
 - Configure Cloudwatch to trigger a Lambda function when a new log fits the suspicious activity fiter
-- Have Lambda send out alerts
+- Have Lambda analyze the log it receives
+- If deemed suspicious, take VPC wide action and send out an alert via AWS SNS
 
 ## Example Workflow
 Here’s an example of what a Lambda function might do:
