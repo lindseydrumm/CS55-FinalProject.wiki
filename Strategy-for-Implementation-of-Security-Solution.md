@@ -15,12 +15,14 @@ The following page started as an outline of tasks, but became a record of our ef
 ### Pivot to Storing Logs in an S3 Bucket
 - Due to numerous issues and difficulties with IAM and not having neccessary permissions to create or pass roles from our accounts we changed our strategy to storing logs in an S3 bucket instead of Cloudwatch. This makes filtering logs and triggering Lambda functions from that a little more difficult, but at least it works
 
-### Creating a Glue Crawler
-- We decided to use AWS Glue in order to be able to translate the log data within the S3 bucket into a SQL Table we could parse with AWS Athena. However, we discovered that Glue would partition the actual file structure(the folders, and subfolders) instead of the data within the logs. The next approach we will take is to try to get the logs stored in the S3 bucket in plaintext so it is possible to analyze them
-
 ## 2. Process Logs
 - Organize logs into groups
 - Create filters to detect specific patterns or anomilies like failed login attempts or suspicious IPs
+
+### Creating a Glue Crawler
+- We decided to use AWS Glue in order to be able to translate the log data within the S3 bucket into a SQL Table we could parse with AWS Athena. However, we discovered that Glue would partition the actual file structure(the folders, and subfolders) instead of the data within the logs. The next approach we will take is to try to get the logs stored in the S3 bucket in plaintext so it is possible to analyze them.
+
+- Maybe we went about this in the wrong way, but getting the logs in a parseable state seemed like a whole final project on its own, so we decided to move onto the Lambda function and come back to this if we had time
 
 ## 3. Analysis and Response
 - Configure Cloudwatch to trigger a Lambda function when a new log fits the suspicious activity fiter
