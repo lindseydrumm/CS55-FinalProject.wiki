@@ -200,25 +200,25 @@ def log_incident(ip_address, user_agent, timestamp):
 We devised three test cases in order to verify that our Lambda function was working successfully: a known safe IP, an IP address from a suspicious country, and an IP generating a large amount of requests.
 
 ### Known IP Address
-
+Test Parameters:
 ![testjson](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/safeipjson.png)
-
+Result:
 ![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/knownresult.png)
 
 This test confirmed that trusted IPs would still be able to access the resources within the VPC
 
 ### Suspicious Location
-
+Testing:
 ![testjson](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/locationjson.png)
-
+Results:
 ![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/locationtest.png)
 
 This test demonstrated the function checking the origin of traffic, deeming it suspicious, and responding by blocking the IP and sending an alert
 
 ### Large Amount of Requests
-
+Testing:
 ![testjson](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/requesttest.png)
-
+Results:
 ![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/requestresult.png)
 
 This test demonstrated the function checking number of requests, deeming it suspicious, and responding by blocking the IP and sending an alert
