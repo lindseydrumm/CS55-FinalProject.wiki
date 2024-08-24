@@ -88,7 +88,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
   - **Safe IP Address:** Verify that known safe IPs are not flagged.
   - **Suspicious IP Address:** Test with IPs from high-risk countries to ensure correct flagging and blocking.
   - **High Request Volume:** Simulate high request counts to test the threshold-based blocking mechanism.
-  - [In-Depth Testing Documentation](#link-to-testing-details)
+  - [In-Depth Testing Documentation](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Strategy-for-Implementation-of-Security-Solution#testing-of-lambda-function)
 
 ### **Challenges and Resolutions:**
 
