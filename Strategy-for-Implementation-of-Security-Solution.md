@@ -196,3 +196,23 @@ def log_incident(ip_address, user_agent, timestamp):
     except ClientError as e:
         print(f"Failed to log incident: {e}")
 ```
+## Testing of Lambda Function
+We devised three test cases in order to verify that our Lambda function was working successfully: a known safe IP, an IP address from a suspicious country, and an IP generating a large amount of requests.
+
+### Known IP Address
+
+![testjson](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/safeipjson.png)
+
+![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/knownresult.png)
+
+### Suspicious Location
+
+![testjson](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/locationjson.png)
+
+![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/locationtest.png)
+
+### Large Amount of Requests
+
+![testjson](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/requesttest.png)
+
+![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/requestresult.png)
