@@ -205,14 +205,20 @@ We devised three test cases in order to verify that our Lambda function was work
 
 ![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/knownresult.png)
 
+This test confirmed that trusted IPs would still be able to access the resources within the VPC
+
 ### Suspicious Location
 
 ![testjson](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/locationjson.png)
 
 ![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/locationtest.png)
 
+This test demonstrated the function checking the origin of traffic, deeming it suspicious, and responding by blocking the IP and sending an alert
+
 ### Large Amount of Requests
 
 ![testjson](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/requesttest.png)
 
 ![testresult](https://github.com/lindseydrumm/CS55-FinalProject/blob/master/func_test_doc/requestresult.png)
+
+This test demonstrated the function checking number of requests, deeming it suspicious, and responding by blocking the IP and sending an alert
