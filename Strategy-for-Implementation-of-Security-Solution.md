@@ -1,5 +1,5 @@
 # Log/Timeline of Events
-The following page started as an outline of tasks, but became a record of our efforts as it was updated as we moved through the project and encountered difficulties and had to adapt to various obstacles
+The following page started as an outline of tasks, but became a record of our efforts as it was updated as we moved through the project and encountered difficulties and obstacles
 
 ## 1. Setup Log Collection
 ### Enable logging from all services
