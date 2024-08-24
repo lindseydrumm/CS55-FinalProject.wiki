@@ -40,7 +40,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
 
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/cs55_finalporjdiagram.drawio.png" height="512">
 
-   - [Detailed Environment Setup Documentation](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Milestone-2#deployment-plan)
+   - [Detailed Environment Setup Documentation](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Milestone-3#deploying-a-functional-cloud-environment)
 
 2. ** Lambda Function Development**
    - Design and implement a Lambda function to handle security events triggered by CloudWatch
