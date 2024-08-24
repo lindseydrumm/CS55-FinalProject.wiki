@@ -41,33 +41,23 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
 
 <img src="https://github.com/lindseydrumm/CS55-FinalProject/blob/master/cs55_finalporjdiagram.drawio.png" height="512">
 
+   - [Detailed Environment Setup Documentation](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Milestone-2#deployment-plan)
 
-2. **Log Processing:**
-   - **Objective:** Organize and analyze logs to detect suspicious activities.
-   - **Tasks:**
-     - **Log Organization:** Group logs and create filters for patterns such as failed login attempts or suspicious IP addresses.
-     - **AWS Glue Crawler:** Attempted to use AWS Glue to convert log data into a SQL table format for querying with Athena, but faced issues with log partitioning. Decided to focus on Lambda functionality first.
-   - [Detailed Log Processing Documentation](#link-to-log-processing)
-
-3. **Analysis and Response:**
-   - **Objective:** Implement automated analysis and response to security threats.
-   - **Tasks:**
-     - **Lambda Function:** Configure CloudWatch to trigger a Lambda function upon detection of suspicious log data.
-     - **Lambda Analysis:** Lambda function analyzes log data to determine if an IP address should be blocked based on request volume and geo-location.
-   - [Detailed Analysis and Response Implementation](#link-to-analysis-response)
-   - [Lambda Function Implementation Details](#link-to-lambda-function-details)
+2. ** Lambda Function Development**
+   - Design and implement a Lambda function to handle security events triggered by CloudWatch
 
 ### **Workflow:**
 
 1. **Event Trigger:**
    - **Source:** CloudWatch (for alerting based on log data patterns)
-   - **Trigger:** Lambda function activation upon detection of suspicious activity (e.g., high volume of failed login attempts).
+   - **Trigger:** Lambda function activation upon detection of suspicious activity (e.g., high volume of requests from an IP).
 
 2. **Log Ingestion:**
-   - **Method:** Logs are ingested and stored in an S3 bucket due to permissions issues with CloudWatch.
-   - **Data Handling:** Lambda function retrieves and processes log data from the S3 bucket.
+   - **Action** Lambda function retrieves log data from CloudWatch based on the trigger event
 
 3. **Analysis:**
+   - **Parsing:** Extract key information from the logs, including IP address and userid
+   - **Blacklist Check:** Verify if the IP address is listed on a known blacklist
    - **Geo-location Check:** Verify the location of IP addresses using an external API.
    - **Suspicious Activity Detection:** Analyze the number of requests from an IP address and check against predefined thresholds.
    - **Decision Making:** Determine if the IP address is deemed suspicious based on request volume and geographical location.
