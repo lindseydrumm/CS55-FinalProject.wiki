@@ -25,7 +25,7 @@
 ⢀⣾⣿⣿⣿⠁⠀⠀⠀⠀⠀⠈⠿⣿⣿⣿⡇⠀     ⠀⠈⠛⢿⣿⣿⣶⣶⣶⣶⣶⣾⣿⣿⠿⠛⠁⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀
 ```
-# Project Overview: Automated Security Monitoring and Response System Using AWS Lambda
+# Project Overview:
 
 ### **COSC 55 Final Project:**
 Automated Security Monitoring and Response System Using AWS Lambda
