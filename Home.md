@@ -93,6 +93,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
 
 - **IAM Permissions:** Faced difficulties with creating and passing IAM roles. Pivoted to S3 bucket storage as a workaround.
 - **Log Parsing:** Issues with AWS Glue’s handling of log file structures led to a focus on Lambda functionality first.
+- For a more detailed account of the challenges faced refer to the project [logs/timeline](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Strategy-for-Implementation-of-Security-Solution#logtimeline-of-events)
 
 ## **Benefits:**
 
