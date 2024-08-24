@@ -80,7 +80,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
     - **Block IP:** Update Network ACLs to block the IP address.
     - **Alert Security Team:** Publish an alert message to AWS SNS.
     - **Log Incident:** Record the incident in CloudWatch.
-  - [Lambda Function Code and Implementation](#link-to-lambda-function-code)
+  - [Lambda Function Code and Implementation](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Security-Solution)
 
 ### **Testing and Validation:**
 
