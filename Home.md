@@ -34,7 +34,7 @@ Automated Security Monitoring and Response System Using AWS Lambda
 ### **Objective:**
 To design and deploy an automated system that uses AWS Lambda to monitor, analyze, and respond to security incidents in real-time, specifically targeting suspicious network traffic within a cloud computing environment.
 
-### **Scope:**
+## **Scope:**
 
 1. **Environment Setup:**
    - **Objective:** Create a sample cloud computing environment on AWS for a small organization.
@@ -46,7 +46,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
 2. ** Lambda Function Development**
    - Design and implement a Lambda function to handle security events triggered by CloudWatch
 
-### **Workflow:**
+## **Workflow:**
 
 1. **Event Trigger:**
    - **Source:** CloudWatch (for alerting based on log data patterns)
@@ -70,7 +70,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
 5. **Reporting:**
    - **Incident Logging:** Store details of blocked IPs and security alerts for future reference and compliance.
 
-### **Lambda Function Details:**
+## **Lambda Function Details:**
 
 - **Functionality:**
   - **Inputs:** IP address, request count, user-agent, timestamp.
@@ -82,7 +82,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
     - **Log Incident:** Record the incident in CloudWatch.
   - [Lambda Function Code and Implementation](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Security-Solution)
 
-### **Testing and Validation:**
+## **Testing and Validation:**
 
 - **Test Cases:**
   - **Safe IP Address:** Verify that known safe IPs are not flagged.
@@ -90,18 +90,18 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
   - **High Request Volume:** Simulate high request counts to test the threshold-based blocking mechanism.
   - [In-Depth Testing Documentation](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Strategy-for-Implementation-of-Security-Solution#testing-of-lambda-function)
 
-### **Challenges and Resolutions:**
+## **Challenges and Resolutions:**
 
 - **IAM Permissions:** Faced difficulties with creating and passing IAM roles. Pivoted to S3 bucket storage as a workaround.
 - **Log Parsing:** Issues with AWS Glue’s handling of log file structures led to a focus on Lambda functionality first.
 
-### **Benefits:**
+## **Benefits:**
 
 - **Automated Security:** Reduces manual intervention by automating the detection and response to suspicious activities.
 - **Real-time Response:** Provides immediate actions against potential threats, improving overall security posture.
 - **Scalability:** The Lambda function can be easily expanded to include additional security checks and response actions.
 
-### **Conclusion:**
+## **Conclusion:**
 
 This project has successfully established an automated system for monitoring and responding to security threats using AWS Lambda. By addressing challenges with permissions and log handling, the system enhances the organization’s security capabilities and provides a scalable solution for future needs.
 
