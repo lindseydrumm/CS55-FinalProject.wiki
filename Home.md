@@ -45,7 +45,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
 2. ** Lambda Function Development**
    - Design and implement a Lambda function to handle security events triggered by CloudWatch
 
-## **Workflow:**
+## **Example Scenario:**
 
 1. **Event Trigger:**
    - **Source:** CloudWatch (for alerting based on log data patterns)
