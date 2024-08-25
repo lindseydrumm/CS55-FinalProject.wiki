@@ -10,10 +10,6 @@ We used Lambda to create functions that are periodically called by CloudWatch or
 
 ## Functions
 
-`lambda_handler`: extracts data from log and respond to suspicious IPs or login attempts if they are found
-- `is_known_ip`: returns true if known, false if not
-- `is_ip_suspicious`: gets location data for IP and returns true if it is from a high-risk country
-
 ```python
 def lambda_handler(event, context):
     # Extract the log data (assuming the log event is passed in event parameter)
@@ -36,11 +32,9 @@ def lambda_handler(event, context):
     return {"status": "Log checked successfully"}
 ```
 
-`take_vpc_action`: calls functions to block the IP, send an alert to security team, and log the incident
-
-- `block_ip_in_vpc`: adds a rule in ACL to block IP from all ports and protocols
-- `alert_security_team`: sends an alert message through sns
-- `log_incident`: logs incident with ip and timestamp
+`lambda_handler`: extracts data from log and respond to suspicious IPs or login attempts if they are found
+- `is_known_ip`: returns true if known, false if not
+- `is_ip_suspicious`: gets location data for IP and returns true if it is from a high-risk country
 
 ```python
 def take_vpc_action(ip_address, user_agent, timestamp):
@@ -54,6 +48,14 @@ def take_vpc_action(ip_address, user_agent, timestamp):
     # Step 3: Log the incident
     log_incident(ip_address, user_agent, timestamp)
 ```
+
+`take_vpc_action`: calls functions to block the IP, send an alert to security team, and log the incident
+
+- `block_ip_in_vpc`: adds a rule in ACL to block IP from all ports and protocols
+- `alert_security_team`: sends an alert message through sns
+- `log_incident`: logs incident with ip and timestamp
+
+
 
 ## Testing
 A detailed description of our testing process can be found on [this](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Strategy-for-Implementation-of-Security-Solution#testing-of-lambda-function) page.
