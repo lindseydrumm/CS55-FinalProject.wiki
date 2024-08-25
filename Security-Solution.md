@@ -14,14 +14,49 @@ We used Lambda to create functions that are periodically called by CloudWatch or
 - `is_known_ip`: returns true if known, false if not
 - `is_ip_suspicious`: gets location data for IP and returns true if it is from a high-risk country
 
+```python
+def lambda_handler(event, context):
+    # Extract the log data (assuming the log event is passed in event parameter)
+    log_data = event['log_data']  
+    ip_address = log_data['ip_address']
+    request_count = log_data['request_count']
+    user_agent = log_data['user_agent']
+    timestamp = log_data['timestamp']
+
+    # Step 1: Geo-location Check
+    if not is_known_ip(ip_address):
+        if is_ip_suspicious(ip_address):
+            take_vpc_action(ip_address,  user_agent, timestamp)
+            
+    # Step 2: Check if the number of requests is suspicious
+    if request_count > THRESHOLD_REQUESTS:
+        print('Number of Requests is suspicious')
+        take_vpc_action(ip_address, user_agent, timestamp)
+
+    return {"status": "Log checked successfully"}
+```
+
 `take_vpc_action`: calls functions to block the IP, send an alert to security team, and log the incident
 
 - `block_ip_in_vpc`: adds a rule in ACL to block IP from all ports and protocols
 - `alert_security_team`: sends an alert message through sns
 - `log_incident`: logs incident with ip and timestamp
 
+```python
+def take_vpc_action(ip_address, user_agent, timestamp):
+    print(f"Taking action against: {ip_address}")
+    # Step 1: Block IP in the VPC by updating Network ACLs
+    block_ip_in_vpc(ip_address)
+
+    # Step 2: Send an alert to the security team
+    alert_security_team(ip_address, user_agent, timestamp)
+
+    # Step 3: Log the incident
+    log_incident(ip_address, user_agent, timestamp)
+```
+
 ## Testing
-A detailed description of our testing process can be found on [this](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Strategy-for-Implementation-of-Security-Solution) page.
+A detailed description of our testing process can be found on [this](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Strategy-for-Implementation-of-Security-Solution#testing-of-lambda-function) page.
 We used Lambda's built-in testing features to create example JSON events that resembled CloudWatch logs for three different cases.
 
 ## Full Code
