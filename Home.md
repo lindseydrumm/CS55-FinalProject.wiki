@@ -100,7 +100,7 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
 ## **Benefits:**
 
 - **Automated Security:** Reduces manual intervention by automating the detection and response to suspicious activities.
-- **Real-time Response:** Provides immediate actions against potential threats, improving overall security posture.
+- **Real-time Response:** Provides immediate actions against potential threats, improving overall security.
 - **Scalability:** The Lambda function can be easily expanded to include additional security checks and response actions.
 
 ## **Conclusion:**
