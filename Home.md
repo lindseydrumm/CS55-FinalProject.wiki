@@ -1,6 +1,8 @@
 # Table of Contents
 - [Project Overview](https://github.com/lindseydrumm/CS55-FinalProject/wiki#project-overview)
 
+- [Conclusion](https://github.com/lindseydrumm/CS55-FinalProject/wiki#conclusion)
+
 - [Milestone 1](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Milestone-1)
 
 - [Milestone 2](https://github.com/lindseydrumm/CS55-FinalProject/wiki/Milestone-2)
@@ -103,6 +105,12 @@ To design and deploy an automated system that uses AWS Lambda to monitor, analyz
 
 ## **Conclusion:**
 
-This project has successfully established an automated system for monitoring and responding to security threats using AWS Lambda. By addressing challenges with permissions and log handling, the system enhances the organization’s security capabilities and provides a scalable solution for future needs.
+In this project, we explored the use of AWS Lambda to automate security functions such as log processing and analysis. While our implementation encountered challenges, particularly with log storage and parsing in our test environment, we successfully demonstrated the functionality of our solution. This experience provided valuable insights into the complex interplay of various AWS services, highlighting their potential to create a secure cloud environment.
+
+The primary obstacles we faced stemmed from insufficient IAM permissions, which limited our ability to create roles and prevented the planned setup of VPC flow logging to CloudWatch. To work around this, we attempted to store logs in an S3 bucket, which introduced the challenge of filtering and parsing the logs. We explored using AWS Glue to transform the logs into a SQL-compatible format, alongside AWS Athena to run queries on the data. However, we encountered an issue where Glue structured the S3 bucket files into a table based on their file paths rather than the log data itself. The effort to restructure the logs into plaintext for Glue crawling proved incredibly time-consuming, leading us to shift focus back to the Lambda function.
+
+Despite these challenges, our Lambda function operated as expected. We believe that with the appropriate IAM permissions, we could have fully implemented our solution in the test environment. 
+
+Overall, this project provided extensive exposure to various AWS services, taught us how to integrate them effectively, and offered a valuable opportunity to deepen our understanding of cybersecurity in the context of cloud computing.
 
 For further details, refer to the linked documentation on specific implementation features and testing.
